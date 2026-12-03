@@ -113,14 +113,9 @@ To be added after deployment on GitHub Pages. Once deployed from this repository
 
 ## Links
 
- GitHub: <https://github.com/EKENEMARTINS>
- 
- LinkedIn: <https://www.linkedin.com/in/ekene-martins-okoro-41a51b383>
- 
- Email: <mailto:ekene.martins.okoro@gmail.com>
- 
- WhatsApp: <https://wa.me/233593368400>
- 
- Datheon: <https://www.datheon.in/training/catalog/full-stack-web-development-internship>
- 
- Datheon verify: <https://datheon.in/verify>
+ - GitHub: <https://github.com/EKENEMARTINS>
+ - LinkedIn: <https://www.linkedin.com/in/ekene-martins-okoro-41a51b383>
+ - Email: <mailto:ekene.martins.okoro@gmail.com>
+ - WhatsApp: <https://wa.me/233593368400>
+ - Datheon: <https://www.datheon.in/training/catalog/full-stack-web-development-internship>
+ - Datheon verify: <https://datheon.in/verify>
