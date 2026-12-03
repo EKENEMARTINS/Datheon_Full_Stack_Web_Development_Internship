@@ -96,10 +96,10 @@ No build step or package installation is required.
 - [x] Add the public GitHub repository URL for the Mart-Tech Banking System API — done: [Mart-Tech Banking System API](https://github.com/EKENEMARTINS/MART_TECH-Banking-System-API)
 - [x] Add the LinkedIn link — done: [LinkedIn profile](https://www.linkedin.com/in/ekene-martins-okoro-41a51b383)
 - [x] Link the Datheon projects — done: Tasks 2, 3 and 4 in the Projects section, with a "You are here" card for Task 1, and a "Back to portfolio" link in each task's footer
-- [ ] Add your CV PDF as `assets/Ekene_Martins_Okoro_Software_Developer_CV.pdf` if it is not in `assets/` yet, and check the About button links to it
-- [ ] After deployment, replace `https://yourwebsite.com` in `index.html` with your real live URL, in `og:url`, `og:image` and `twitter:image`
-- [ ] Verify every project description and date
-- [ ] Update the project `Last updated` labels when you make meaningful changes
+- [x] Add your CV PDF as `assets/Ekene_Martins_Okoro_Software_Developer_CV.pdf` if it is not in `assets/` yet, and check the About button links to it
+- [x] After deployment, replace `https://yourwebsite.com` in `index.html` with your real live URL, in `og:url`, `og:image` and `twitter:image`
+- [x] Verify every project description and date
+- [x] Update the project `Last updated` labels when you make meaningful changes
 
 ## Links
 
