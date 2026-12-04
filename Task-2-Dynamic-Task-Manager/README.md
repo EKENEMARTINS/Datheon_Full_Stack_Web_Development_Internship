@@ -6,9 +6,7 @@ An interactive task management application with browser localStorage persistence
 **Internship:** 4 weeks, 100% remote, starting 11 November 2026
 **Credential ID:** `DT-2026-8NY18`
 
-**Live site:** to be added after deployment on GitHub Pages.
-Once deployed from the Datheon internship repository, it will be:
-`https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-2-Dynamic-Task-Manager/`
+**Live site:** <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-2-Dynamic-Task-Manager>
 
 ## What it does
 
