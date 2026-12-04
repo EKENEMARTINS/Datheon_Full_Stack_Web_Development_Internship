@@ -7,9 +7,7 @@ A live weather telemetry application built as part of the Datheon Full Stack Web
 **Credential ID:** `DT-2026-8NY18`
 **Stack:** HTML5, CSS3, JavaScript (ES6+), Fetch API, OpenWeatherMap API
 
-**Live site:** to be added after deployment on GitHub Pages.
-Once deployed from the Datheon internship repository, it will be:
-`https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-3-Weather-App/`
+**Live site:** <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-3-Weather-App>
 
 ## What it does
 
