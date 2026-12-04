@@ -7,9 +7,7 @@ A modern e-commerce storefront built as part of the Datheon Full Stack Web Devel
 **Credential ID:** `DT-2026-8NY18`
 **Stack:** HTML5, CSS3, JavaScript (ES6+), Fetch API, FakeStoreAPI
 
-**Live site:** to be added after deployment on GitHub Pages.
-Once deployed from the Datheon internship repository, it will be:
-`https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-4-E-Commerce-Catalog/`
+**Live site:** <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-4-E-Commerce-Catalog>
 
 ## What it does
 
