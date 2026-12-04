@@ -106,10 +106,10 @@ A storefront with live products from the FakeStoreAPI, category filtering, searc
 
 To be added after deployment on GitHub Pages. Once deployed from this repository, the sites will be:
 
-- Task 1: `https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-1-Developer-Portfolio/`
-- Task 2: `https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-2-Dynamic-Task-Manager/`
-- Task 3: `https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-3-Weather-App/`
-- Task 4: `https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-4-E-Commerce-Catalog/`
+- Task 1: <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-1-Developer-Portfolio>
+- Task 2: <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-2-Dynamic-Task-Manager>
+- Task 3: <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-3-Weather-App>
+- Task 4: <https://EKENEMARTINS.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-4-E-Commerce-Catalog>
 
 ## Links
 
