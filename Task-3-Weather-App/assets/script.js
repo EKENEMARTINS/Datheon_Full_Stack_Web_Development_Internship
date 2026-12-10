@@ -1,4 +1,4 @@
-const API_KEY = '360ef5796be0b4b174698a675f4f13d6';
+const PROXY_URL = 'https://emo-weather-proxy.okoromartinsekene.workers.dev';
 
 const cityForm = document.getElementById('cityForm');
 const cityInput = document.getElementById('cityInput');
@@ -62,7 +62,7 @@ async function fetchWeather(city) {
     forecastSection.hidden = true;
 
     try {
-        const url = 'https://api.openweathermap.org/data/2.5/weather?q=' + encodeURIComponent(city) + '&appid=' + API_KEY + '&units=metric';
+        const url = PROXY_URL + '?type=weather&city=' + encodeURIComponent(city);
         const response = await fetch(url);
 
         if (!response.ok) {
@@ -99,7 +99,7 @@ const backToTop = document.getElementById('backToTop');
 
 async function fetchForecast(city) {
     try {
-        const url = 'https://api.openweathermap.org/data/2.5/forecast?q=' + encodeURIComponent(city) + '&appid=' + API_KEY + '&units=metric';
+        const url = PROXY_URL + '?type=forecast&city=' + encodeURIComponent(city);
         const response = await fetch(url);
         if (!response.ok) return;
 
